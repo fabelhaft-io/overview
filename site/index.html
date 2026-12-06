@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- no scripts, nothing from other sites: only this site's own style sheet and icon -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      name="description"
+      content="Small tools for data files by fabelhaft: deltastic compares files, overthyme follows one record through many. They run in your browser - your files never leave it."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <title>fabelhaft</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="intro">
+        <h1 class="brand">fabelhaft</h1>
+        <p class="lead">
+          Small tools for the files your data lives in. They run in your browser:
+          <strong>your files never leave it</strong> - no upload, no account, no tracking.
+        </p>
+      </header>
+
+      <main>
+        <h2 class="visually-hidden">The tools</h2>
+        <ul class="tools">
+          <li class="tool deltastic">
+            <div class="tool-head">
+              <svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+                <defs>
+                  <linearGradient id="deltastic-mark" x1="8" x2="22" y1="0" y2="0" gradientUnits="userSpaceOnUse">
+                    <stop offset="0" stop-color="#f27474" />
+                    <stop offset="1" stop-color="#e266ad" />
+                  </linearGradient>
+                </defs>
+                <rect width="32" height="32" rx="7" fill="#242424" />
+                <g fill="none" stroke="url(#deltastic-mark)" stroke-width="3.6" stroke-linecap="round">
+                  <circle cx="14" cy="19.5" r="5.7" />
+                  <path d="M19.7 6.5v19" />
+                </g>
+              </svg>
+              <h3>
+                <!-- the whole card is this link (styles.css: .tool-link::after) -->
+                <a class="tool-link" href="https://fabelhaft-io.github.io/deltastic/"
+                  ><span class="wordmark">deltastic</span></a
+                >
+              </h3>
+            </div>
+            <p class="tool-text">
+              Compare two files and see what actually changed - line by line, word by word, and by structure: which
+              keys, elements and cells.
+            </p>
+            <ul class="formats" aria-label="Formats">
+              <li>Text</li>
+              <li>CSV</li>
+              <li>JSON</li>
+              <li>JSON5</li>
+              <li>XML</li>
+              <li>Excel</li>
+            </ul>
+            <p class="tool-foot">
+              <span class="open" aria-hidden="true">Open deltastic</span>
+              <a class="source" href="https://github.com/fabelhaft-io/deltastic">Source on GitHub</a>
+            </p>
+          </li>
+
+          <li class="tool overthyme">
+            <div class="tool-head">
+              <svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+                <rect width="32" height="32" rx="7" fill="#242424" />
+                <g transform="translate(1.2 0)">
+                  <path
+                    d="M9.5 28.5C11.5 20.5 16.5 12.5 21.5 6.5"
+                    fill="none"
+                    stroke="#8cae7a"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  />
+                  <g fill="#8cae7a">
+                    <ellipse cx="13.89" cy="22.28" rx="3.0" ry="1.4" transform="rotate(-26.7 13.89 22.28)" />
+                    <ellipse cx="9.9" cy="20.72" rx="3.0" ry="1.4" transform="rotate(-110.7 9.9 20.72)" />
+                    <ellipse cx="16.16" cy="17.53" rx="2.76" ry="1.29" transform="rotate(-20.4 16.16 17.53)" />
+                    <ellipse cx="12.65" cy="15.7" rx="2.76" ry="1.29" transform="rotate(-104.4 12.65 15.7)" />
+                    <ellipse cx="18.67" cy="13.17" rx="2.46" ry="1.15" transform="rotate(-15.5 18.67 13.17)" />
+                    <ellipse cx="15.66" cy="11.26" rx="2.46" ry="1.15" transform="rotate(-99.5 15.66 11.26)" />
+                    <ellipse cx="21.07" cy="9.46" rx="2.1" ry="0.98" transform="rotate(-11.6 21.07 9.46)" />
+                    <ellipse cx="18.59" cy="7.63" rx="2.1" ry="0.98" transform="rotate(-95.6 18.59 7.63)" />
+                  </g>
+                  <g fill="#c8a9d8">
+                    <circle cx="22.3" cy="5.4" r="1.55" />
+                    <circle cx="24.5" cy="6.9" r="1.25" />
+                    <circle cx="21.0" cy="3.2" r="1.2" />
+                    <circle cx="24.1" cy="3.9" r="1.2" />
+                  </g>
+                </g>
+              </svg>
+              <h3>
+                <a class="tool-link" href="https://fabelhaft-io.github.io/overthyme/"
+                  ><span class="wordmark">overthyme</span></a
+                >
+              </h3>
+            </div>
+            <p class="tool-text">
+              Follow one record through hundreds of files - daily snapshots, change logs or a temporal table - and see
+              every version of it, and what changed from one to the next.
+            </p>
+            <ul class="formats" aria-label="Formats">
+              <li>CSV</li>
+              <li>JSON</li>
+              <li>XML</li>
+            </ul>
+            <p class="tool-foot">
+              <span class="open" aria-hidden="true">Open overthyme</span>
+              <a class="source" href="https://github.com/fabelhaft-io/overthyme">Source on GitHub</a>
+            </p>
+          </li>
+
+          <li class="tool upcoming">
+            <div class="tool-head">
+              <svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+                <rect
+                  x="1"
+                  y="1"
+                  width="30"
+                  height="30"
+                  rx="6.5"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-dasharray="3 3"
+                />
+                <path
+                  d="M16 10v12M10 16h12"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <h3>More on the way</h3>
+            </div>
+            <p class="tool-text">
+              More tools are planned - small, focused and just as private: everything stays in your browser.
+            </p>
+          </li>
+        </ul>
+      </main>
+
+      <footer class="footer">
+        <a href="https://github.com/fabelhaft-io">github.com/fabelhaft-io</a>
+        <a href="imprint.html">Imprint</a>
+        <a href="privacy.html">Privacy</a>
+      </footer>
+    </div>
+  </body>
+</html>

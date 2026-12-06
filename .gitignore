@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+
+# tests
+test-results/
+playwright-report/
+playwright/.cache/
+
+# logs
+*.log
+npm-debug.log*
+
+# IDEs and OS
+.idea/
+.junie/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
