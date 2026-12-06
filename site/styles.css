@@ -210,6 +210,34 @@ a:focus-visible {
   font-weight: 600;
 }
 
+/* --- categories: a heading and what holds for all of its tools, then their cards ------------------------------ */
+
+.category + .category {
+  margin-top: 3.5rem;
+}
+
+.category-head {
+  margin-bottom: 1.5rem;
+}
+
+.category-head h2 {
+  margin: 0;
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.category-head p {
+  margin: 0.35rem 0 0;
+  max-width: 44rem;
+  color: var(--muted);
+}
+
+.category-head strong {
+  color: var(--fg);
+  font-weight: 600;
+}
+
 /* --- the cards: three columns, two on a tablet, one on a phone ------------------------------------------------ */
 
 .tools {

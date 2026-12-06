@@ -7,6 +7,11 @@ The overview page of the fabelhaft tools (`fabelhaft-io/overview`), served by Gi
   `favicon.svg`. No build step, no framework, **no scripts**: the CSP meta tag in every page
   (`default-src 'none'; style-src 'self'; img-src 'self'; ...`) forbids them, and the privacy policy says so - a
   script, a font or anything from another site needs both changed.
+- **Categories**: the lead under the name speaks for every tool and app ("Tools and apps, made with care ...");
+  a promise that holds only for some - "your files never leave your browser" - belongs to their category. Each
+  category is a `<section class="category">` with a heading, one line on what holds for all of its tools, and its
+  own `<ul class="tools">` grid. Today there is one, "In your browser"; a different kind (a desktop or mobile app, a
+  larger application with a server, ...) gets a new section with its own line - never under "In your browser".
 - **Cards**: one `<li class="tool <name>">` per tool, in a grid of three columns (two below 64rem, one below 40rem).
   Each card's colours come from the tool itself (`--tool`, `--from` / `--to` = its wordmark gradient, `--tool-text`
   = its 4.5:1 text shade, light and dark) - take them from the tool's `styles.css`, not new ones. The mark is the

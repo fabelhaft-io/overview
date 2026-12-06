@@ -28,6 +28,16 @@ test('each tool has a card that links the hosted tool and its source', async ({ 
   }
 });
 
+test('the browser promise belongs to its category, not to every tool', async ({ page }) => {
+  await page.goto('./');
+  await expect(page.locator('.lead')).not.toContainText('browser');
+  const category = page.getByRole('region', { name: 'In your browser' });
+  await expect(category).toContainText('your files never leave your browser');
+  for (const { name } of TOOLS) {
+    await expect(category.locator(`.tool.${name}`)).toHaveCount(1);
+  }
+});
+
 test('a click anywhere on a card opens the tool, a click on "Source on GitHub" the source', async ({ page }) => {
   await page.goto('./');
   const card = page.locator('.tool.deltastic');

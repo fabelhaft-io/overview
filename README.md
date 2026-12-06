@@ -1,14 +1,17 @@
 # fabelhaft
 
-The overview of the fabelhaft tools - small tools for data files that run in your browser, so your files never
-leave it: <https://fabelhaft-io.github.io/overview/>
+The overview of the fabelhaft tools and apps: <https://fabelhaft-io.github.io/overview/>
+
+### In your browser
+
+Open the page and start: your files never leave your browser - no upload, no account, no tracking.
 
 | Tool                                                  | What it does                                                         |
 | ----------------------------------------------------- | -------------------------------------------------------------------- |
 | [deltastic](https://fabelhaft-io.github.io/deltastic/) | Compare two files - line by line, word by word, and by structure.    |
 | [overthyme](https://fabelhaft-io.github.io/overthyme/) | Follow one record through hundreds of files and see every version.   |
 
-More tools are on the way.
+More are on the way.
 
 ## Development
 
