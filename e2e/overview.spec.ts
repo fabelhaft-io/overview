@@ -60,6 +60,27 @@ for (const [width, columns] of [
   });
 }
 
+test('the support link at the top right opens Ko-fi in a new tab; on a phone just the cup', async ({ page }) => {
+  await page.goto('./');
+  const link = page.getByRole('banner').getByRole('link', { name: 'Support fabelhaft on Ko-fi (opens in a new tab)' });
+  await expect(link).toHaveAttribute('href', 'https://ko-fi.com/lucasbrandenburg');
+  await expect(link).toHaveAttribute('target', '_blank');
+  await expect(link).toHaveAttribute('rel', 'noopener noreferrer');
+  for (const width of [1280, 375]) {
+    await page.setViewportSize({ width, height: 800 });
+    const box = await link.boundingBox();
+    const brand = await page.getByRole('heading', { level: 1 }).boundingBox();
+    const cards = await page.locator('.tools').boundingBox();
+    // right of the name, at the right edge of the content (the cards)
+    expect(box?.x).toBeGreaterThan((brand?.x ?? 0) + (brand?.width ?? 0));
+    expect((box?.x ?? 0) + (box?.width ?? 0)).toBeCloseTo((cards?.x ?? 0) + (cards?.width ?? 0), 0);
+    await expectNoHorizontalScroll(page);
+  }
+  // on a phone round, as wide as high
+  const box = await link.boundingBox();
+  expect(box?.width).toBeCloseTo(box?.height ?? 0, 0);
+});
+
 test('the page runs no scripts and allows nothing from other sites', async ({ page }) => {
   await page.goto('./');
   await expect(page.locator('meta[http-equiv="Content-Security-Policy"]')).toHaveAttribute(

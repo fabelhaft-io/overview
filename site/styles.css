@@ -10,6 +10,9 @@
   --surface: #f6f8fa;
   --card: #ffffff;
   --shadow: 0 1px 2px rgba(31, 35, 40, 0.06), 0 1px 3px rgba(31, 35, 40, 0.08);
+  /* the support pill: grey like the tools' buttons */
+  --button-bg: #e6e6e6;
+  --button-border: #cfcfcf;
   /* the family's colours, for the name and the page's glow: overthyme's greens, deltastic's coral and magenta */
   --green: #6c9c54;
   --coral: #ef5b5b;
@@ -33,6 +36,8 @@
     --surface: #2e2e2e;
     --card: #2a2a2a;
     --shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+    --button-bg: #3d3d3d;
+    --button-border: #4d4d4d;
     --green: #8cae7a;
     --coral: #f27474;
     --brand-1: #66b891;
@@ -118,8 +123,62 @@ a:focus-visible {
 
 /* --- the name and the lead ------------------------------------------------------------------------------------- */
 
+/* the name and the lead on the left, the support link at the top right */
 .intro {
   margin-bottom: 3rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 1rem;
+}
+
+.intro .brand,
+.intro .lead {
+  grid-column: 1;
+}
+
+/* the support link: a small pill, as in the tools' header; inverted under the pointer */
+.support {
+  grid-column: 2;
+  grid-row: 1;
+  /* centred on the name's line */
+  align-self: center;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  height: 2.25rem;
+  padding: 0 0.85rem;
+  border: 1px solid var(--button-border);
+  border-radius: 999px;
+  background: var(--button-bg);
+  color: var(--fg);
+  box-shadow: var(--shadow);
+  font-size: 0.8125rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.support:hover {
+  background: var(--fg);
+  border-color: var(--fg);
+  color: var(--bg);
+}
+
+/* on a phone just the cup, round ("Support" stays in the link's name) */
+@media (max-width: 40rem) {
+  .support {
+    width: 2.25rem;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .support-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
 }
 
 .brand {

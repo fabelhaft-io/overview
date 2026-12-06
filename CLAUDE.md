@@ -12,6 +12,9 @@ The overview page of the fabelhaft tools (`fabelhaft-io/overview`), served by Gi
   = its 4.5:1 text shade, light and dark) - take them from the tool's `styles.css`, not new ones. The mark is the
   tool's favicon, inlined. The heading link covers the whole card (`.tool-link::after`); "Source on GitHub" sits
   above it. The dashed "More on the way" card keeps the third column filled - replace it with the next tool.
+- **Support link** at the top right of `index.html`: the same "☕ Support" pill as in the tools' header (Ko-fi,
+  `https://ko-fi.com/lucasbrandenburg`, new tab; on a phone just the cup), a plain link - no Ko-fi widget (a
+  script). The privacy policy names Ko-fi under "Links".
 - Light / dark follows the system (`prefers-color-scheme`), no switch: a switch would need a script and storage.
 - **Imprint and privacy policy** (English and German, the German version applies): the operator is the same as the
   tools' official builds (`Operator.tsx` there). Keep the privacy policy in step with what the page does.
